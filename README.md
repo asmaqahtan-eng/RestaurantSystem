@@ -22,3 +22,15 @@
 ## الصلاحيات
 - Admin وManager: إضافة وتعديل وحذف.
 - Employee وCashier وChef: قراءة حسب كل موديول.
+## الحالة الحالية للمشروع
+
+### الموديولات المكتملة
+- **الفئات (Categories)، الأصناف (MenuItems)، الطاولات (Tables)، الدفع (Payments):** عمليات Get All وGet By Id وPOST وPUT وDELETE (الدفع بدون PUT وDELETE)، مع Pagination وبحث وفلترة وترتيب.
+
+### الجداول غير المبنية بعد
+- **Orders، OrderItems، Reservations، Customers:** موجودة كنماذج (Models) في قاعدة البيانات، لكن لم يُبنَ لها Repository أو Service أو Controller حتى الآن.
+
+### ميزات غير منفذة حتى الآن
+- **Swagger مع دعم Bearer:** الموجود حالياً OpenAPI فقط.
+- **Refresh Token:** غير منفذ.
+- **عرض تقديمي:** غير مرفق.
