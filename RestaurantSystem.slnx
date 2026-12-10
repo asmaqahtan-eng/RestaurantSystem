@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../../../../../../RestaurantSystem/RestaurantSystem/RestaurantSystem.API/RestaurantSystem.API.csproj" />
+  <Project Path="../../../../../../../../RestaurantSystem/RestaurantSystem/RestaurantSystem.Core/RestaurantSystem.Core.csproj" />
+  <Project Path="../../../../../../../../RestaurantSystem/RestaurantSystem/RestaurantSystem.DataAccess/RestaurantSystem.DataAccess.csproj" />
+  <Project Path="../../../../../../../../RestaurantSystem/RestaurantSystem/RestaurantSystem.Infrastructure/RestaurantSystem.Infrastructure.csproj" />
+</Solution>
