@@ -1,9 +1,15 @@
 {
   "info": {
-    "_postman_id": "bf8057ff-9043-428d-9447-6de52fba6367",
     "name": "Restaurant System",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_exporter_id": "59340617"
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "https://localhost:7041" },
+    { "key": "token", "value": "" }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [{ "key": "token", "value": "{{token}}", "type": "string" }]
   },
   "item": [
     {
@@ -12,33 +18,15 @@
         {
           "name": "Register",
           "request": {
-            "auth": {
-              "type": "noauth"
-            },
+            "auth": { "type": "noauth" },
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"username\": \"newuser1\",\n  \"email\": \"newuser1@test.com\",\n  \"password\": \"Test@1234\"\n}"
+              "raw": "{\n  \"username\": \"postman_user\",\n  \"email\": \"postman_user@test.com\",\n  \"password\": \"Test@1234\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/auth/register",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "auth",
-                "register"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/auth/register"
+          }
         },
         {
           "name": "Login",
@@ -54,33 +42,15 @@
             }
           ],
           "request": {
-            "auth": {
-              "type": "noauth"
-            },
+            "auth": { "type": "noauth" },
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"username\": \"emp1\",\n  \"password\": \"Test@1234\"\n}"
+              "raw": "{\n  \"username\": \"Asma_Qahtan\",\n  \"password\": \"ضعي_كلمة_المرور_هنا\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/auth/login",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "auth",
-                "login"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/auth/login"
+          }
         }
       ]
     },
@@ -89,114 +59,39 @@
       "item": [
         {
           "name": "Get All",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/categories",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "categories"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/categories" }
         },
         {
           "name": "Get By Id",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/categories/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "categories",
-                "1"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/categories/1" }
         },
         {
           "name": "Create",
           "request": {
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"عصائر\",\n  \"description\": \"عصائر طازجة\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/categories",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "categories"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/categories"
+          }
         },
         {
           "name": "Update",
           "request": {
             "method": "PUT",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"قهوة\",\n  \"description\": \"مشروبات القهوة الساخنة\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/categories/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "categories",
-                "1"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/categories/1"
+          }
         },
         {
           "name": "Delete",
-          "request": {
-            "method": "DELETE",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/categories/3",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "categories",
-                "3"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/categories/3" }
         }
       ]
     },
@@ -205,114 +100,39 @@
       "item": [
         {
           "name": "Get All",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/menuitems",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "menuitems"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/menuitems" }
         },
         {
           "name": "Get By Id",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/menuitems/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "menuitems",
-                "1"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/menuitems/1" }
         },
         {
           "name": "Create",
           "request": {
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"موكا\",\n  \"price\": 13.00,\n  \"description\": \"قهوة بالشوكولاتة\",\n  \"categoryId\": 1\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/menuitems",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "menuitems"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/menuitems"
+          }
         },
         {
           "name": "Update",
           "request": {
             "method": "PUT",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"قهوة لاتيه\",\n  \"price\": 12.50,\n  \"description\": null,\n  \"categoryId\": 1\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/menuitems/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "menuitems",
-                "1"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/menuitems/1"
+          }
         },
         {
           "name": "Delete",
-          "request": {
-            "method": "DELETE",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/menuitems/6",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "menuitems",
-                "6"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/menuitems/6" }
         }
       ]
     },
@@ -321,114 +141,39 @@
       "item": [
         {
           "name": "Get All",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/tables",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tables"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/tables" }
         },
         {
           "name": "Get By Id",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/tables/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tables",
-                "1"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/tables/1" }
         },
         {
           "name": "Create",
           "request": {
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"tableNumber\": 6,\n  \"seats\": 4,\n  \"status\": \"Available\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/tables",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tables"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/tables"
+          }
         },
         {
           "name": "Update",
           "request": {
             "method": "PUT",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"tableNumber\": 1,\n  \"seats\": 2,\n  \"status\": \"Available\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/tables/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tables",
-                "1"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/tables/1"
+          }
         },
         {
           "name": "Delete",
-          "request": {
-            "method": "DELETE",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/tables/5",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tables",
-                "5"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/tables/5" }
         }
       ]
     },
@@ -437,89 +182,136 @@
       "item": [
         {
           "name": "Get All",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/payments",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "payments"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/payments" }
         },
         {
           "name": "Get By Id",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/payments/1",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "payments",
-                "1"
-              ]
-            }
-          },
-          "response": []
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/payments/1" }
         },
         {
           "name": "Create",
           "request": {
             "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
               "raw": "{\n  \"orderId\": 1,\n  \"amount\": 50.00,\n  \"paymentMethod\": \"Cash\"\n}"
             },
-            "url": {
-              "raw": "{{baseUrl}}/api/payments",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "payments"
-              ]
-            }
-          },
-          "response": []
+            "url": "{{baseUrl}}/api/payments"
+          }
         }
       ]
-    }
-  ],
-  "auth": {
-    "type": "bearer",
-    "bearer": [
-      {
-        "key": "token",
-        "value": "{{token}}",
-        "type": "string"
-      }
-    ]
-  },
-  "variable": [
-    {
-      "key": "baseUrl",
-      "value": "https://localhost:7041"
     },
     {
-      "key": "token",
-      "value": ""
+      "name": "Orders",
+      "item": [
+        {
+          "name": "Get All",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/orders" }
+        },
+        {
+          "name": "Get By Id",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/orders/1" }
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tableId\": 1,\n  \"items\": [\n    { \"menuItemId\": 1, \"quantity\": 2 }\n  ]\n}"
+            },
+            "url": "{{baseUrl}}/api/orders"
+          }
+        },
+        {
+          "name": "Delete",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/orders/1" }
+        }
+      ]
+    },
+    {
+      "name": "Customers",
+      "item": [
+        {
+          "name": "Get All",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/customers" }
+        },
+        {
+          "name": "Get By Id",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/customers/1" }
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"سارة أحمد\",\n  \"phoneNumber\": \"0500000002\"\n}"
+            },
+            "url": "{{baseUrl}}/api/customers"
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"سارة أحمد علي\"\n}"
+            },
+            "url": "{{baseUrl}}/api/customers/1"
+          }
+        },
+        {
+          "name": "Delete",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/customers/3" }
+        }
+      ]
+    },
+    {
+      "name": "Reservations",
+      "item": [
+        {
+          "name": "Get All",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/reservations" }
+        },
+        {
+          "name": "Get By Id",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/reservations/1" }
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": 1,\n  \"tableId\": 1,\n  \"reservationTime\": \"2026-12-12T19:00:00\",\n  \"guestCount\": 2\n}"
+            },
+            "url": "{{baseUrl}}/api/reservations"
+          }
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"guestCount\": 3\n}"
+            },
+            "url": "{{baseUrl}}/api/reservations/1"
+          }
+        },
+        {
+          "name": "Delete",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/reservations/1" }
+        }
+      ]
     }
   ]
 }
